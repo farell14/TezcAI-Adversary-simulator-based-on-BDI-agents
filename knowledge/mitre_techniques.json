@@ -1,0 +1,90 @@
+{
+  "framework": "MITRE ATT&CK",
+  "version": "14.0",
+  "description": "Técnicas de MITRE ATT&CK mapeadas a fases de pentesting",
+  "methodology": "PTES/SANS",
+  "tactics": [
+    {
+      "id": "TA0043",
+      "name": "Reconnaissance",
+      "phase": "P2",
+      "techniques": [
+        {"id": "T1595", "name": "Active Scanning", "implemented": true},
+        {"id": "T1595.001", "name": "Scanning IP Blocks", "implemented": true},
+        {"id": "T1595.002", "name": "Vulnerability Scanning", "implemented": true},
+        {"id": "T1592", "name": "Gather Victim Host Information", "implemented": false},
+        {"id": "T1592.002", "name": "Software Discovery", "implemented": false},
+        {"id": "T1593", "name": "Search Open Websites/Domains", "implemented": false},
+        {"id": "T1594", "name": "Search Victim-Owned Websites", "implemented": false}
+      ]
+    },
+    {
+      "id": "TA0007",
+      "name": "Discovery",
+      "phase": "P3",
+      "techniques": [
+        {"id": "T1016", "name": "System Network Configuration Discovery", "implemented": true},
+        {"id": "T1018", "name": "Remote System Discovery", "implemented": true},
+        {"id": "T1046", "name": "Network Service Discovery", "implemented": true},
+        {"id": "T1082", "name": "System Information Discovery", "implemented": true},
+        {"id": "T1083", "name": "File and Directory Discovery", "implemented": false},
+        {"id": "T1087", "name": "Account Discovery", "implemented": false},
+        {"id": "T1049", "name": "System Network Connections Discovery", "implemented": false},
+        {"id": "T1069", "name": "Permission Groups Discovery", "implemented": false}
+      ]
+    },
+    {
+      "id": "TA0006",
+      "name": "Credential Access",
+      "phase": "P5",
+      "techniques": [
+        {"id": "T1110", "name": "Brute Force", "implemented": false},
+        {"id": "T1110.001", "name": "Password Guessing", "implemented": false},
+        {"id": "T1110.003", "name": "Password Spraying", "implemented": false},
+        {"id": "T1078", "name": "Valid Accounts", "implemented": false},
+        {"id": "T1552", "name": "Unsecured Credentials", "implemented": false},
+        {"id": "T1555", "name": "Credentials from Password Stores", "implemented": false}
+      ]
+    },
+    {
+      "id": "TA0001",
+      "name": "Initial Access",
+      "phase": "P5",
+      "techniques": [
+        {"id": "T1190", "name": "Exploit Public-Facing Application", "implemented": false},
+        {"id": "T1133", "name": "External Remote Services", "implemented": false},
+        {"id": "T1078", "name": "Valid Accounts", "implemented": false}
+      ]
+    },
+    {
+      "id": "TA0008",
+      "name": "Lateral Movement",
+      "phase": "P6",
+      "techniques": [
+        {"id": "T1021", "name": "Remote Services", "implemented": false},
+        {"id": "T1021.001", "name": "Remote Desktop Protocol", "implemented": false},
+        {"id": "T1021.004", "name": "SSH", "implemented": false},
+        {"id": "T1021.002", "name": "SMB/Windows Admin Shares", "implemented": false}
+      ]
+    },
+    {
+      "id": "TA0003",
+      "name": "Persistence",
+      "phase": "P6",
+      "techniques": [
+        {"id": "T1053", "name": "Scheduled Task/Job", "implemented": false},
+        {"id": "T1136", "name": "Create Account", "implemented": false},
+        {"id": "T1098", "name": "Account Manipulation", "implemented": false}
+      ]
+    }
+  ],
+  "pentest_phases": [
+    {"id": "P1", "name": "Pre-engagement", "description": "Definición de alcance y reglas de engagement"},
+    {"id": "P2", "name": "Reconnaissance", "description": "Recopilación pasiva y activa de información"},
+    {"id": "P3", "name": "Scanning & Enumeration", "description": "Escaneo de puertos, servicios y vulnerabilidades"},
+    {"id": "P4", "name": "Vulnerability Analysis", "description": "Análisis y priorización de vulnerabilidades"},
+    {"id": "P5", "name": "Exploitation", "description": "Explotación de vulnerabilidades identificadas"},
+    {"id": "P6", "name": "Post-Exploitation", "description": "Escalada de privilegios, movimiento lateral, persistencia"},
+    {"id": "P7", "name": "Reporting", "description": "Documentación y reporte de hallazgos"}
+  ]
+}
